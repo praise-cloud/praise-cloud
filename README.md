@@ -41,37 +41,14 @@
 </tr>
 </table>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="PRAISE UGOCHIM GEORGEWILL GitHub proof metrics" />
-</picture>
-</p>
-
 <h2>Selected work</h2>
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&repos=praise-cloud%2Fschool_project%2Cpraise-cloud%2FSchool_test6%2Cpraise-cloud%2Fconference-tickets%2Cpraise-cloud%2Ffinovault-web&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&repos=praise-cloud%2Fschool_project%2Cpraise-cloud%2FSchool_test6%2Cpraise-cloud%2Fconference-tickets%2Cpraise-cloud%2Ffinovault-web&v=recruiter-projects-1&mode=dark" width="100%" alt="PRAISE UGOCHIM GEORGEWILL selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/praise-cloud/school_project">school_project</a></h3>
-<p>A selected public project.</p>
-<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/praise-cloud/school_project">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/praise-cloud/School_test6">School_test6</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/praise-cloud/conference-tickets">conference-tickets</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/praise-cloud/finovault-web">finovault-web</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href=https://github.com/praise-cloud/Chirpify.git">Chirpify</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/praise-cloud/Kubernetes-EKS-Cluster-with-GitOps-Observability.git">Kubernetes-EKS-Cluster-with-GitOps-Observability</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/praise-cloud/Cloud-Cost-Optimization.git">Cloud-Cost-Optimization</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/praise-cloud/DevSecOps-Pipeline.git">DevSecOps-Pipeline</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
 </tr>
 </table>
 
@@ -79,8 +56,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="PRAISE UGOCHIM GEORGEWILL technology stack" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="PRAISE UGOCHIM GEORGEWILL technology stack" />
 </picture>
 </p>
 
@@ -98,8 +75,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="PRAISE UGOCHIM GEORGEWILL contribution activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="PRAISE UGOCHIM GEORGEWILL contribution activity" />
 </picture>
 </p>
 
@@ -111,5 +88,3 @@
 <td width="38%" valign="middle" align="right"><a href="https://github.com/praise-cloud">GitHub</a><br /><a href="https://praisestealth.framer.website/">Website</a><br /><a href="https://x.com/PraiseGeorgewil">X</a></td>
 </tr>
 </table>
-
-<p align="center"><sub>PRAISE UGOCHIM GEORGEWILL · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
