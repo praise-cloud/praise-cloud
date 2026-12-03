@@ -1,20 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Systems Builder</title>
-<desc id="desc">Cloud infrastructure, automation, and platform reliability.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101820"/><stop offset="1" stop-color="#1c2932"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f08a24"/><stop offset="1" stop-color="#ffc078"/></linearGradient>
-</defs>
-<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
-<path d="M0 238H1200" stroke="#34434d" stroke-width="1"/>
-<circle cx="1010" cy="150" r="112" fill="none" stroke="#34434d" stroke-width="1.5"/>
-<circle cx="1010" cy="150" r="78" fill="none" stroke="#f08a24" stroke-opacity=".65" stroke-width="1.5"/>
-<circle cx="1010" cy="150" r="43" fill="#f08a24" fill-opacity=".12" stroke="#ffc078" stroke-width="1.5"/>
-<path d="M1010 72V228M932 150H1088M955 95L1065 205M1065 95L955 205" stroke="#f08a24" stroke-opacity=".45" stroke-width="1.2"/>
-<circle cx="1010" cy="150" r="8" fill="#ffc078"/>
-<rect x="72" y="66" width="9" height="9" rx="2" fill="#f08a24"/>
-<text x="100" y="76" fill="#ffc078" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">ENGINEERING PORTFOLIO</text>
-<text x="72" y="151" fill="#f5f7f8" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">SYSTEMS BUILDER</text>
-<text x="75" y="195" fill="#c4cdd2" font-family="Arial, Helvetica, sans-serif" font-size="22">Cloud infrastructure  /  Automation  /  Reliability</text>
-<text x="75" y="257" fill="#93a2ab" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2">PRAISE UGOCHIM GEORGEWILL  ·  GITHUB</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Praise Georgewill — Systems Builder</title><desc id="desc">Cloud infrastructure, automation, and reliability.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0d0f"/><stop offset="1" stop-color="#202326"/></linearGradient><linearGradient id="orange"><stop stop-color="#f28b28"/><stop offset="1" stop-color="#ffc078"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern></defs>
+<rect width="1200" height="360" rx="22" fill="url(#bg)"/><rect width="1200" height="360" rx="22" fill="url(#grid)"/><path d="M0 302H1200" stroke="#f28b28" stroke-opacity=".55"/>
+<rect x="72" y="62" width="42" height="4" rx="2" fill="url(#orange)"/><text x="72" y="105" fill="#f6a04a" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">PRAISE GEORGEWILL / ENGINEERING</text>
+<text x="68" y="181" fill="#f5f5f2" font-family="Arial,sans-serif" font-size="58" font-weight="700">SYSTEMS</text><text x="68" y="244" fill="#f5f5f2" font-family="Arial,sans-serif" font-size="58" font-weight="700">BUILDER<tspan fill="#f28b28">.</tspan></text>
+<text x="73" y="282" fill="#b8bdc0" font-family="Arial,sans-serif" font-size="18" letter-spacing="1">CLOUD INFRASTRUCTURE · AUTOMATION · RELIABILITY</text>
+<g transform="translate(870 80)" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect width="230" height="190" rx="18" stroke="#657078" stroke-opacity=".5"/><rect x="32" y="32" width="166" height="42" rx="8" stroke="#f28b28" stroke-width="2"/><rect x="32" y="116" width="74" height="42" rx="8" stroke="#9ba4a9" stroke-width="1.5"/><rect x="124" y="116" width="74" height="42" rx="8" stroke="#9ba4a9" stroke-width="1.5"/><path d="M115 74V94H69V116M115 94H161V116" stroke="#f28b28" stroke-width="2"/><path d="M52 53H82M94 53H178M49 137H88M141 137H181" stroke="#f5a04a" stroke-width="2"/><circle cx="115" cy="94" r="4" fill="#f28b28" stroke="none"/></g>
+<text x="72" y="333" fill="#737d83" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">BUILD WITH INTENT. OPERATE WITH CLARITY.</text></svg>
