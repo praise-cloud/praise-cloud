@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>Praise-cloud</sub></p>
 <h1>PRAISE UGOCHIM GEORGEWILL</h1>
-<h2>full-stack & Cloud engineer</h2>
+<h2>System BUilder (DevOps & Cloud Infrastructure)</h2>
 <p>Full-stack &amp; cloud engineer learning AWS, Linux, Terraform &amp; Kubernetes in public. Open to remote roles.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Flic en flac, Mauritius</sub></p>
