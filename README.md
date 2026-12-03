@@ -147,7 +147,7 @@ A CI/CD security workflow covering code analysis, dependency checks, secret scan
 
 A Flutter financial application using Riverpod, with authentication, currency preferences, and backend synchronisation.
 
-**Flutter** · **Dart** · **Riverpod**
+**Flutter** · **Dart** · **Typescript**
 
 </td>
 </tr>
