@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Systems Builder</title>
+<desc id="desc">Cloud infrastructure, automation, and platform reliability.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101820"/><stop offset="1" stop-color="#1c2932"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f08a24"/><stop offset="1" stop-color="#ffc078"/></linearGradient>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+<path d="M0 238H1200" stroke="#34434d" stroke-width="1"/>
+<circle cx="1010" cy="150" r="112" fill="none" stroke="#34434d" stroke-width="1.5"/>
+<circle cx="1010" cy="150" r="78" fill="none" stroke="#f08a24" stroke-opacity=".65" stroke-width="1.5"/>
+<circle cx="1010" cy="150" r="43" fill="#f08a24" fill-opacity=".12" stroke="#ffc078" stroke-width="1.5"/>
+<path d="M1010 72V228M932 150H1088M955 95L1065 205M1065 95L955 205" stroke="#f08a24" stroke-opacity=".45" stroke-width="1.2"/>
+<circle cx="1010" cy="150" r="8" fill="#ffc078"/>
+<rect x="72" y="66" width="9" height="9" rx="2" fill="#f08a24"/>
+<text x="100" y="76" fill="#ffc078" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">ENGINEERING PORTFOLIO</text>
+<text x="72" y="151" fill="#f5f7f8" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">SYSTEMS BUILDER</text>
+<text x="75" y="195" fill="#c4cdd2" font-family="Arial, Helvetica, sans-serif" font-size="22">Cloud infrastructure  /  Automation  /  Reliability</text>
+<text x="75" y="257" fill="#93a2ab" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2">PRAISE UGOCHIM GEORGEWILL  ·  GITHUB</text>
+</svg>
