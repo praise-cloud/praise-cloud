@@ -4,8 +4,8 @@
   <p>
     <a href="https://praisegeorgewill.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-F28B28?style=for-the-badge&labelColor=17191B" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/praise-georgewill/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-F28B28?style=for-the-badge&labelColor=17191B" alt="LinkedIn" /></a>
-    <a href="https://www.instagram.com/praise.georgewill/"><img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-F28B28?style=for-the-badge&labelColor=17191B" alt="Instagram" /></a>
-    <a href="https://www.threads.com/@praise.georgewill"><img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-F28B28?style=for-the-badge&labelColor=17191B" alt="Threads" /></a>
+    <a href="https://www.instagram.com/praise.georgewill/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-F28B28?style=for-the-badge&labelColor=17191B" alt="Instagram" /></a>
+    <a href="https://www.threads.com/@praise.georgewill"><img src="https://img.shields.io/badge/THREADS-FOLLOW-F28B28?style=for-the-badge&labelColor=17191B" alt="Threads" /></a>
     <a href="https://x.com/PraiseGeorgewil"><img src="https://img.shields.io/badge/X-FOLLOW-F28B28?style=for-the-badge&labelColor=17191B" alt="X" /></a>
   </p>
   <p><b>CLOUD INFRASTRUCTURE &nbsp; / &nbsp; PLATFORM ENGINEERING &nbsp; / &nbsp; SOFTWARE SYSTEMS</b></p>
@@ -19,9 +19,7 @@
 
 ## Engineering beyond the interface.
 I’m Praise Georgewill. I help businesses eliminate infrastructure bottlenecks, reduce operational complexity, and build reliable technology systems that can scale with their growth. My focus is making applications easier to deploy, infrastructure easier to manage, and technology more dependable so businesses can spend less time dealing with operational problems and more time building their products.
-<br/>
-<br/>
-**OPEN TO:** Cloud, DevOps, Systems Administration and Backend Engineering opportunities.
+
 </td>
 <td width="38%" valign="top">
 
@@ -38,7 +36,7 @@ I’m Praise Georgewill. I help businesses eliminate infrastructure bottlenecks,
 </td>
 </tr>
 <tr>
-  <td width="100%" valign="top">
+  <td width="62%" valign="top">
 
 ## Engineering Principle.
 
@@ -51,6 +49,13 @@ I’m Praise Georgewill. I help businesses eliminate infrastructure bottlenecks,
 **Evidence over assumptions.**
 
 **Documentation as part of delivery.**
+</td>
+<td width="38%" valign="top">
+
+  ## OPEN TO.
+  Cloud, DevOps and Backend Engineering opportunities.
+  <br/>
+  **Location** : Remote
 </td>
 </tr>
 </table>
@@ -185,9 +190,10 @@ A Flutter financial application using Riverpod, with authentication, currency pr
 ---
 
 <div align="center">
-  <img src="https://img.shields.io/badge/LET'S_BUILD-SOMETHING_USEFUL-F28B28?style=for-the-badge&labelColor=17191B" alt="Let's build something useful" />
+  <a href="https://cal.com/praise-georgewill/discovery-meeting"><img src="https://img.shields.io/badge/Work with Me-Book A Call-F28B28?style=for-the-badge&labelColor=17191B" alt="Book A Call" /></a>
   
   ### Have an infrastructure or software challenge?
   I’m interested in thoughtful teams building useful products and dependable systems.
-  <sub>MAURITIUS / BUILD WITH INTENT. OPERATE WITH CLARITY.</sub>
+  <br/>
+  <sub>*_MAURITIUS / BUILD WITH INTENT. OPERATE WITH CLARITY._*</sub>
 </div>
