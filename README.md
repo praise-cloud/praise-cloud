@@ -1,90 +1,78 @@
+<!-- Profile README for https://github.com/praise-cloud -->
+
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>Praise-cloud</sub></p>
-<h1>PRAISE UGOCHIM GEORGEWILL</h1>
-<h2>System Builder (DevOps & Cloud Infrastructure)</h2>
-<p>Full-stack &amp; cloud engineer learning AWS, Linux, Terraform &amp; Kubernetes in public. Open to remote roles.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Flic en flac, Mauritius</sub></p>
-<p><a href="https://github.com/praise-cloud">GitHub</a> &nbsp;·&nbsp; <a href="https://praisestealth.framer.website/">Website</a> &nbsp;·&nbsp; <a href="https://x.com/PraiseGeorgewil">X</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/78528599?u=0475d8f4bcc66f1a750d81bb831d0d37fd9a547a&amp;v=4" width="180" alt="PRAISE UGOCHIM GEORGEWILL GitHub avatar" />
-</td>
-</tr>
-</table>
+# PRAISE UGOCHIM GEORGEWILL
+
+### Systems Builder · Cloud Infrastructure · Platform Reliability
+
+I build and document practical software and infrastructure projects, with a focus on cloud platforms, automation, security, and reliable delivery.
+
+<p>
+  <a href="https://praisestealth.framer.website/">Website</a> ·
+  <a href="https://www.linkedin.com/in/praise-georgewill/">LinkedIn</a> ·
+  <a href="https://x.com/PraiseGeorgewil">X</a> ·
+  <a href="https://github.com/praise-cloud">GitHub</a>
+</p>
+
+<img src="assets/hero.svg" alt="Systems Builder — Cloud Infrastructure, Automation, Reliability" width="100%" />
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>full-stack engineer and Cloud engineer · TypeScript · JavaScript · Dart</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>18 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>716 contributions · 116 active days</p></td>
-</tr>
-</table>
+## What I work on
 
-<p><sub>Full-stack &amp; cloud engineer learning AWS, Linux, Terraform &amp; Kubernetes in public. Open to remote roles.</sub></p>
+| Cloud infrastructure | Platform engineering | Software systems |
+| --- | --- | --- |
+| AWS fundamentals, infrastructure as code, cost awareness | CI/CD, containerisation, Kubernetes, observability | APIs, application architecture, backend and full-stack development |
 
-<h2>Proof at a glance</h2>
+I value clear documentation, repeatable deployments, security-conscious defaults, and systems that are understandable to the people who operate them.
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>18</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>716</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>8</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+## Selected projects
 
-<h2>Selected work</h2>
+### [Kubernetes EKS Cluster with GitOps & Observability](https://github.com/praise-cloud/Kubernetes-EKS-Cluster-with-GitOps-Observability)
+An infrastructure project exploring AWS EKS provisioning with Terraform, GitOps delivery using Argo CD, and monitoring with Prometheus and Grafana.
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href=https://github.com/praise-cloud/Chirpify.git">Chirpify</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/praise-cloud/Kubernetes-EKS-Cluster-with-GitOps-Observability.git">Kubernetes-EKS-Cluster-with-GitOps-Observability</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/praise-cloud/Cloud-Cost-Optimization.git">Cloud-Cost-Optimization</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/praise-cloud/DevSecOps-Pipeline.git">DevSecOps-Pipeline</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
+### [Cloud Cost Optimization](https://github.com/praise-cloud/Cloud-Cost-Optimization)
+A FinOps-oriented project covering resource visibility, tagging, rightsizing considerations, lifecycle policies, and cost monitoring.
 
-<h2>Technical toolkit</h2>
+### [DevSecOps Pipeline](https://github.com/praise-cloud/DevSecOps-Pipeline)
+A CI/CD security workflow exploring automated code and dependency checks, secret scanning, container scanning, and infrastructure security checks.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="PRAISE UGOCHIM GEORGEWILL technology stack" />
-</picture>
-</p>
+### [Finovault](https://github.com/praise-cloud/finovault)
+A Flutter financial application project using Riverpod, with authentication, currency preferences, and backend synchronisation.
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>36% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>30% of public code</sub></td>
-<td width="20%" align="center"><strong>Dart</strong><br /><sub>19% of public code</sub></td>
-<td width="20%" align="center"><strong>Go</strong><br /><sub>5% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>5% of public code</sub></td>
-</tr>
-</table>
+### [Chirpify](https://github.com/praise-cloud/Chirpify)
+A further application project from my public GitHub work.
 
-<h2>Consistency signal</h2>
+> Project repositories document implementation and learning work. Any performance, savings, availability, or security outcomes should be treated as illustrative unless independently measured and explicitly documented.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=praise-cloud&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78528599%3Fu%3D0475d8f4bcc66f1a750d81bb831d0d37fd9a547a%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="PRAISE UGOCHIM GEORGEWILL contribution activity" />
-</picture>
-</p>
+## Technology I use and explore
 
-<hr />
+**Cloud & infrastructure:** AWS, Linux, Terraform, Docker, Kubernetes
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/praise-cloud">GitHub</a><br /><a href="https://praisestealth.framer.website/">Website</a><br /><a href="https://x.com/PraiseGeorgewil">X</a></td>
-</tr>
-</table>
+**Delivery & reliability:** GitHub Actions, CI/CD, GitOps, Prometheus, Grafana
+
+**Development:** Python, TypeScript, JavaScript, Node.js, FastAPI, Flutter, Dart
+
+**Data:** PostgreSQL and relational database fundamentals
+
+## Current focus
+
+- Strengthening Linux, networking, and cloud infrastructure fundamentals.
+- Building reproducible AWS and Kubernetes projects.
+- Improving automation, observability, and secure delivery practices.
+- Publishing clear technical notes and project documentation.
+
+## Contact
+
+I’m interested in engineering opportunities and collaborations involving cloud infrastructure, platform reliability, DevOps, and backend systems.
+
+- **Website:** https://praisestealth.framer.website/
+- **LinkedIn:** https://www.linkedin.com/in/praise-georgewill/
+- **GitHub:** https://github.com/praise-cloud
+
+<div align="center">
+  <sub>Build deliberately. Automate repeatable work. Make systems reliable.</sub>
+</div>
