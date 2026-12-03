@@ -180,10 +180,6 @@ A Flutter financial application using Riverpod, with authentication, currency pr
 ## GITHUB ACTIVITY
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=praise-cloud&show_icons=true&hide_border=true&bg_color=17191B&title_color=F28B28&icon_color=F28B28&text_color=F6F4EF&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=praise-cloud&layout=compact&hide_border=true&bg_color=17191B&title_color=F28B28&text_color=F6F4EF" alt="Most used languages" />
-</div>
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=praise-cloud&hide_border=true&background=17191B&ring=F28B28&fire=F28B28&currStreakLabel=F28B28&sideLabels=F6F4EF&dates=92989B&currStreakNum=F6F4EF&sideNums=F6F4EF" alt="GitHub contribution streak" width="72%" />
 </div>
 
