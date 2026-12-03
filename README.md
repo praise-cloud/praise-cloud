@@ -4,7 +4,8 @@
   <p>
     <a href="https://praisegeorgewill.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-F28B28?style=for-the-badge&labelColor=17191B" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/praise-georgewill/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-F28B28?style=for-the-badge&labelColor=17191B" alt="LinkedIn" /></a>
-    <a href="https://github.com/praise-cloud"><img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-F28B28?style=for-the-badge&labelColor=17191B" alt="GitHub" /></a>
+    <a href="https://www.instagram.com/praise.georgewill/"><img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-F28B28?style=for-the-badge&labelColor=17191B" alt="Instagram" /></a>
+    <a href="https://www.threads.com/@praise.georgewill"><img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-F28B28?style=for-the-badge&labelColor=17191B" alt="Threads" /></a>
     <a href="https://x.com/PraiseGeorgewil"><img src="https://img.shields.io/badge/X-FOLLOW-F28B28?style=for-the-badge&labelColor=17191B" alt="X" /></a>
   </p>
   <p><b>CLOUD INFRASTRUCTURE &nbsp; / &nbsp; PLATFORM ENGINEERING &nbsp; / &nbsp; SOFTWARE SYSTEMS</b></p>
@@ -188,6 +189,5 @@ A Flutter financial application using Riverpod, with authentication, currency pr
   
   ### Have an infrastructure or software challenge?
   I’m interested in thoughtful teams building useful products and dependable systems.
-  **[Portfolio](https://praisegeorgewill.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/praise-georgewill/) &nbsp; · &nbsp; [GitHub](https://github.com/praise-cloud)**
   <sub>MAURITIUS / BUILD WITH INTENT. OPERATE WITH CLARITY.</sub>
 </div>
