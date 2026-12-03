@@ -17,13 +17,10 @@
 <td width="62%" valign="top">
 
 ## Engineering beyond the interface.
-
-I’m Praise — a systems-focused engineer interested in the infrastructure, automation, and software foundations that keep products running.
-
-I work across cloud and application engineering, with a growing focus on **AWS, Linux, networking, infrastructure as code, CI/CD, containers, and platform reliability**.
-
-My approach is practical: understand the system, build it deliberately, automate repeatable work, and make it easier to operate.
-
+I’m Praise Georgewill. I help businesses eliminate infrastructure bottlenecks, reduce operational complexity, and build reliable technology systems that can scale with their growth. My focus is making applications easier to deploy, infrastructure easier to manage, and technology more dependable so businesses can spend less time dealing with operational problems and more time building their products.
+<br/>
+<br/>
+**OPEN TO:** Cloud, DevOps, Systems Administration and Backend Engineering opportunities.
 </td>
 <td width="38%" valign="top">
 
@@ -31,13 +28,28 @@ My approach is practical: understand the system, build it deliberately, automate
 
 | | |
 |:--|:--|
-| **Focus** | Cloud & Platform |
-| **Also build** | Backend / Full-stack |
-| **Location** | Mauritius |
+| **Primary Focus** | Cloud & Platform Engineering |
+| **Engineering** | Infrastructure & Automation |
+| **Software** | Backend & Application System
+| **Based In** | Mauritius |
 | **Working style** | Build · Document · Improve |
 
-**OPEN TO:** Cloud, DevOps, Systems Administration and Backend Engineering opportunities.
+</td>
+</tr>
+<tr>
+  <td width="100%" valign="top">
 
+## Engineering Principle.
+
+**Clarity over complexity.**
+
+**Automation over repetition.**
+
+**Security from the start.**
+
+**Evidence over assumptions.**
+
+**Documentation as part of delivery.**
 </td>
 </tr>
 </table>
@@ -153,42 +165,9 @@ A Flutter financial application using Riverpod, with authentication, currency pr
 
 **DEVELOPMENT & DATA**
 
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,nodejs,fastapi,postgres,flutter,dart" alt="Python, TypeScript, JavaScript, Node.js, FastAPI, PostgreSQL, Flutter, Dart" />
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,nodejs,go,postgres,flutter,dart" alt="Python, TypeScript, JavaScript, Node.js, FastAPI, PostgreSQL, Flutter, Dart" />
 
 </div>
-
----
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-## NOW / IN PROGRESS
-
-- Deepening Linux and networking fundamentals.
-- Building practical AWS infrastructure projects.
-- Improving Terraform, Docker, and Kubernetes workflows.
-- Strengthening Python automation and backend engineering.
-- Practising monitoring, troubleshooting, and secure delivery.
-
-</td>
-<td width="42%" valign="top">
-
-## ENGINEERING PRINCIPLES
-
-**Clarity over complexity.**
-
-**Automation over repetition.**
-
-**Security from the start.**
-
-**Evidence over assumptions.**
-
-**Documentation as part of delivery.**
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -206,6 +185,7 @@ A Flutter financial application using Riverpod, with authentication, currency pr
 
 <div align="center">
   <img src="https://img.shields.io/badge/LET'S_BUILD-SOMETHING_USEFUL-F28B28?style=for-the-badge&labelColor=17191B" alt="Let's build something useful" />
+  
   ### Have an infrastructure or software challenge?
   I’m interested in thoughtful teams building useful products and dependable systems.
   **[Portfolio](https://praisegeorgewill.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/praise-georgewill/) &nbsp; · &nbsp; [GitHub](https://github.com/praise-cloud)**
